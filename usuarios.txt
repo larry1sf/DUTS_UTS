@@ -1,0 +1,3 @@
+RECTOR|123|Admin UTS|admin|15000||-|-|-
+TECNOLOGO|1081786401|Carlos Garcia Rodriguez|2004|1000|3|-|-|-
+RECTOR|22122212|AdminDuts|2026|0||-|-|-
